@@ -1,3 +1,7 @@
+<p align="center">
+  ![lalitjakhar github io_image-3d-carousel-html-css_ (2)](https://github.com/user-attachments/assets/63b16185-ccec-489e-8daf-be34694a03b0)
+</p>
+
 # 3D Image Carousel (HTML & CSS)
 
 A 3D image carousel built with only HTML and CSS. Slides rotate around a circular track using CSS transforms.
